@@ -49,7 +49,7 @@
 
 <img src="https://streak-stats.demolab.com?user=amogh9594&hide_border=true&background=0d0e16&ring=a78bfa&fire=f472b6&currStreakLabel=22d3ee&sideLabels=e5e7eb&currStreakNum=e5e7eb&sideNums=e5e7eb&dates=9ca3af" alt="Streak stats"/>
 
-<img src="https://ghchart.rshah.org/22d3ee/amogh9594" alt="Contribution graph" width="100%"/>
+<!--<img src="https://ghchart.rshah.org/22d3ee/amogh9594" alt="Contribution graph" width="100%"/>-->
 
 </div>
 
