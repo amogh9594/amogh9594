@@ -1,60 +1,74 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="hero.svg?v=2">
-    <img src="hero.svg?v=2" alt="Amogh Kawle - Python Developer, Data Analyst, and Web Developer" width="100%">
-  </picture>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=6,11,20&section=header&text=Amogh%20Kawle&fontSize=62&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Python%20Developer%20%C2%B7%20Data%20Analyst%20%C2%B7%20Web%20Developer&descSize=18&descAlignY=58" alt="Amogh Kawle" width="100%"/>
+
+<a href="https://github.com/amogh9594">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=640&height=48&lines=Hi+there%2C+I'm+Amogh+%F0%9F%91%8B;I+build+Python+backends;AWS+%2B+workflow+automation;LLM-powered+apps+that+ship" alt="Typing intro"/>
+</a>
+
+<p>
+  <img src="https://img.shields.io/badge/Mumbai-India-0d0e16?style=for-the-badge&labelColor=0d0e16&color=22d3ee" alt="Mumbai"/>
+  <img src="https://img.shields.io/badge/Parekh%20Integrated%20Services-0d0e16?style=for-the-badge&labelColor=0d0e16&color=a78bfa" alt="Company"/>
+  <img src="https://img.shields.io/badge/Open%20to-collabs-0d0e16?style=for-the-badge&labelColor=0d0e16&color=f472b6" alt="Open to collabs"/>
+</p>
+
 </div>
 
-<div align="center">
-  <a href="https://github.com/amogh9594">
-    <img src="https://img.shields.io/badge/GitHub-amogh9594-0d0e16?style=for-the-badge&logo=github&logoColor=22d3ee" alt="GitHub"/>
-  </a>
-  <a href="https://amogh9594.github.io/amoghkawleportfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-0d0e16?style=for-the-badge&logo=googledrive&logoColor=a78bfa" alt="Portfolio"/>
-  </a>
-  <img src="https://img.shields.io/badge/Mumbai-India-0d0e16?style=for-the-badge&logo=googlemaps&logoColor=f472b6" alt="Mumbai, India"/>
-</div>
+## What I do
 
-## What I build
-
-<div align="center">
-  <img src="about-life.svg?v=2" alt="Data, APIs, automation, LLM applications, and life beyond the terminal" width="100%">
-</div>
+- Build Python backends and APIs
+- Automate workflows and run services on AWS
+- Build AI applications with LLM tooling, from local models (Ollama, LM Studio) to cloud APIs (OpenAI, LangChain)
+- Analyse data in Jupyter notebooks
 
 ## Tech stack
 
 <div align="center">
-  <img src="stack.svg?v=2" alt="Python, FastAPI, AWS, Azure, Git, JavaScript, Jupyter, LangChain, Ollama, OpenAI, and Linux" width="100%">
+
+<img src="https://skillicons.dev/icons?i=python,aws,azure,fastapi,git,github,html,css,js,linux,vscode&perline=11" alt="Tech stack icons"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/LLMs-0d0e16?style=flat-square&labelColor=0d0e16&color=22d3ee" alt="LLMs"/>
+<img src="https://img.shields.io/badge/LangChain-0d0e16?style=flat-square&labelColor=0d0e16&color=a78bfa" alt="LangChain"/>
+<img src="https://img.shields.io/badge/OpenAI-0d0e16?style=flat-square&labelColor=0d0e16&color=f472b6" alt="OpenAI"/>
+<img src="https://img.shields.io/badge/Ollama-0d0e16?style=flat-square&labelColor=0d0e16&color=22d3ee" alt="Ollama"/>
+<img src="https://img.shields.io/badge/LM%20Studio-0d0e16?style=flat-square&labelColor=0d0e16&color=a78bfa" alt="LM Studio"/>
+<img src="https://img.shields.io/badge/Jupyter-0d0e16?style=flat-square&labelColor=0d0e16&color=f472b6" alt="Jupyter"/>
+<img src="https://img.shields.io/badge/OCR-0d0e16?style=flat-square&labelColor=0d0e16&color=22d3ee" alt="OCR"/>
+<img src="https://img.shields.io/badge/Workflow%20automation-0d0e16?style=flat-square&labelColor=0d0e16&color=a78bfa" alt="Workflow automation"/>
+
 </div>
 
-## Snapshot
+## GitHub stats
 
 <div align="center">
-  <img src="id-dashboard.svg?v=2" alt="Developer profile snapshot and repository activity" width="100%">
+
+<!-- <img height="170" src="https://github-readme-stats.vercel.app/api?username=amogh9594&show_icons=true&hide_border=true&bg_color=0d0e16&title_color=22d3ee&icon_color=a78bfa&text_color=e5e7eb" alt="GitHub stats"/> -->
+<!--<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amogh9594&layout=compact&hide_border=true&bg_color=0d0e16&title_color=22d3ee&text_color=e5e7eb" alt="Top languages"/>-->
+
+<img src="https://streak-stats.demolab.com?user=amogh9594&hide_border=true&background=0d0e16&ring=a78bfa&fire=f472b6&currStreakLabel=22d3ee&sideLabels=e5e7eb&currStreakNum=e5e7eb&sideNums=e5e7eb&dates=9ca3af" alt="Streak stats"/>
+
+<!--<img src="https://ghchart.rshah.org/22d3ee/amogh9594" alt="Contribution graph" width="100%"/>-->
+
 </div>
 
-## Featured projects
+## Projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [lending-club-loan-data-analysis](https://github.com/amogh9594/lending-club-loan-data-analysis) | Exploratory analysis and modeling on lending-club loan data | Jupyter, Python |
-| [facial-recognition-simplilearn](https://github.com/amogh9594/facial-recognition-simplilearn) | Facial recognition experiments using a standard image dataset | Jupyter, Python |
-| [python-tkinter-mini-project](https://github.com/amogh9594/python-tkinter-mini-project) | Desktop mini-project examples built with Tkinter | Python, Tkinter |
+| [aws-with-python](https://github.com/amogh9594/aws-with-python) | A hands-on tutorial for working with AWS from Python | Python, AWS |
+| [azure-with-python](https://github.com/amogh9594/azure-with-python) | Azure services driven from Python notebooks | Jupyter, Azure |
 | [docquery](https://github.com/amogh9594/docquery) | Document query engine powered by large language models | Jupyter, LLMs |
-| [weather-api](https://github.com/amogh9594/weather-api) | A small API project for retrieving weather data | Python |
-
-## Contribution city
-
-<div align="center">
-  <img src="profile-3d-contrib/profile-night-view.svg?v=2" alt="3D contribution graph for amogh9594" width="100%">
-</div>
+| [weather-api](https://github.com/amogh9594/weather-api) | A small weather API | Python |
 
 ## Connect
 
 <div align="center">
-  <img src="connect.svg?v=2" alt="Find Amogh on his portfolio, repositories, and GitHub" width="100%">
-</div>
 
-<div align="center">
-  <sub>Built with Python, data, APIs, and a lot of curiosity.</sub>
+<a href="https://amogh9594.github.io/amoghkawleportfolio/"><img src="https://img.shields.io/badge/Portfolio-0d0e16?style=for-the-badge&labelColor=0d0e16&color=22d3ee" alt="Portfolio"/></a>
+<a href="https://github.com/amogh9594?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0d0e16?style=for-the-badge&labelColor=0d0e16&color=a78bfa" alt="Repositories"/></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=gradient&customColorList=6,11,20&section=footer" alt="" width="100%"/>
+
 </div>
