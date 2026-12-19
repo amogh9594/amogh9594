@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <defs>
+    <linearGradient id="c-bg" x2="1" y2="1"><stop stop-color="#0d0e16"/><stop offset="1" stop-color="#16102a"/></linearGradient>
+  </defs>
+  <rect width="1200" height="380" rx="26" fill="url(#c-bg)"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <g transform="translate(40 26)">
+      <circle cx="198" cy="92" r="48" fill="#f5c7a9"/>
+      <path d="M150 88c3-43 26-62 49-62 31 4 46 27 43 62-15-16-31-23-48-26-15 11-29 19-44 26z" fill="#171821"/>
+      <rect x="159" y="82" width="78" height="24" rx="12" fill="#111827"/>
+      <path d="M170 94h56" stroke="#22d3ee" stroke-width="3"/><circle cx="184" cy="94" r="4" fill="#22d3ee"/><circle cx="212" cy="94" r="4" fill="#22d3ee"/>
+      <path d="M112 306c10-121 43-166 86-166 46 0 82 46 94 166z" fill="#22d3ee" opacity=".22"/>
+      <path d="M198 140v166" stroke="#a78bfa" stroke-width="5"/>
+      <path d="M198 208c50-2 74-48 116-58" fill="none" stroke="#f5c7a9" stroke-width="22" stroke-linecap="round"/>
+      <path d="M310 150l42-34" fill="none" stroke="#f5c7a9" stroke-width="14" stroke-linecap="round"/>
+      <path d="M352 116l26-12" stroke="#f472b6" stroke-width="5" stroke-linecap="round"/>
+      <rect x="354" y="56" width="230" height="58" rx="29" fill="#fff" fill-opacity=".055" stroke="#f472b6" stroke-opacity=".45"/>
+      <text x="469" y="82" text-anchor="middle" fill="#f472b6" font-family="ui-monospace,monospace" font-size="18" font-weight="800">@amogh9594</text>
+      <text x="469" y="101" text-anchor="middle" fill="#94a3b8" font-size="11">LET'S BUILD SOMETHING</text>
+    </g>
+    <g transform="translate(660 58)">
+      <text x="0" y="0" fill="#f8fafc" font-size="24" font-weight="800">Connect</text>
+      <g transform="translate(0 32)">
+        <a href="https://amogh9594.github.io/amoghkawleportfolio/" target="_blank"><rect width="250" height="72" rx="16" fill="#151827" stroke="#22d3ee" stroke-opacity=".35"/><circle cx="38" cy="36" r="18" fill="#22d3ee" fill-opacity=".12"/><text x="38" y="43" text-anchor="middle" fill="#22d3ee" font-size="18" font-weight="800">P</text><text x="70" y="33" fill="#f8fafc" font-size="16" font-weight="700">Portfolio</text><text x="70" y="52" fill="#94a3b8" font-size="12">Explore my work</text><text x="220" y="44" fill="#22d3ee" font-size="22">→</text></a>
+        <a href="https://github.com/amogh9594?tab=repositories" target="_blank"><g transform="translate(266)"><rect width="250" height="72" rx="16" fill="#151827" stroke="#a78bfa" stroke-opacity=".35"/><circle cx="38" cy="36" r="18" fill="#a78bfa" fill-opacity=".12"/><text x="38" y="43" text-anchor="middle" fill="#a78bfa" font-size="18" font-weight="800">R</text><text x="70" y="33" fill="#f8fafc" font-size="16" font-weight="700">Repositories</text><text x="70" y="52" fill="#94a3b8" font-size="12">Browse 41 projects</text><text x="220" y="44" fill="#a78bfa" font-size="22">→</text></g></a>
+      </g>
+      <g transform="translate(0 116)">
+        <a href="https://github.com/amogh9594" target="_blank"><rect width="250" height="72" rx="16" fill="#151827" stroke="#f472b6" stroke-opacity=".35"/><circle cx="38" cy="36" r="18" fill="#f472b6" fill-opacity=".12"/><text x="38" y="43" text-anchor="middle" fill="#f472b6" font-size="18" font-weight="800">G</text><text x="70" y="33" fill="#f8fafc" font-size="16" font-weight="700">GitHub</text><text x="70" y="52" fill="#94a3b8" font-size="12">@amogh9594</text><text x="220" y="44" fill="#f472b6" font-size="22">→</text></a>
+        <a href="https://github.com/amogh9594?tab=stars" target="_blank"><g transform="translate(266)"><rect width="250" height="72" rx="16" fill="#151827" stroke="#22d3ee" stroke-opacity=".35"/><circle cx="38" cy="36" r="18" fill="#22d3ee" fill-opacity=".12"/><text x="38" y="43" text-anchor="middle" fill="#22d3ee" font-size="18" font-weight="800">★</text><text x="70" y="33" fill="#f8fafc" font-size="16" font-weight="700">Starred</text><text x="70" y="52" fill="#94a3b8" font-size="12">Projects I find useful</text><text x="220" y="44" fill="#22d3ee" font-size="22">→</text></g></a>
+      </g>
+    </g>
+  </g>
+</svg>
